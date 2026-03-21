@@ -1,2 +1,3 @@
-# modern-bug-tracker-8akj
-Automated issue comment bot repository
+# Modern Bug Tracker 8Akj
+
+Automated issue comment bot repository.
